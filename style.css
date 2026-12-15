@@ -248,3 +248,34 @@ h1 em, h2 em { color: var(--gold-light); font-weight: 500; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
+
+
+/* Cinematic cooked-meat and kebab showcases */
+.food-features { display: grid; gap: 22px; margin-top: 56px; }
+.food-feature { position: relative; min-height: 390px; display: grid; grid-template-columns: 1.05fr .95fr; overflow: hidden; background: #eae4d7; isolation: isolate; }
+.food-feature-kebabs { grid-template-columns: .95fr 1.05fr; background: #e1e4d9; }
+.food-feature-image { position: relative; min-height: 390px; overflow: hidden; background-position: center; background-size: cover; transform: scale(1.08); transition: transform 1.25s cubic-bezier(.2,.7,.2,1); }
+.food-feature-cooked .food-feature-image { background-image: url("https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1400&q=88"); }
+.food-feature-kebabs .food-feature-image { grid-column: 2; grid-row: 1; background-image: url("https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=1400&q=88"); }
+.food-feature-copy { align-self: center; max-width: 510px; padding: 55px clamp(28px,6vw,82px); opacity: 0; transform: translateY(24px); transition: opacity .75s ease .2s, transform .75s ease .2s; }
+.food-feature-kicker { margin: 28px 0 9px; color: #987342; font-size: 8px; font-weight: 700; letter-spacing: .22em; }
+.food-feature-copy h3 { margin: 0 0 15px; color: var(--forest); font: 500 clamp(35px,4vw,51px)/1.1 var(--serif); letter-spacing: -.04em; }
+.food-feature-copy h3 em { color: #a47f4d; font-weight: 500; }
+.food-feature-copy > p:not(.food-feature-kicker) { max-width: 360px; color: #687067; font-size: 11px; line-height: 1.9; }
+.food-feature-copy .text-link { color: var(--forest); }
+.food-feature-number { position: absolute; right: 22px; bottom: 15px; color: rgba(24,51,41,.18); font: 52px var(--serif); }
+.food-feature-kebabs .food-feature-number { right: auto; left: 22px; }
+.food-feature.is-visible .food-feature-image { transform: scale(1); }
+.food-feature.is-visible .food-feature-copy { opacity: 1; transform: translateY(0); }
+.food-feature::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(90deg, transparent 35%, rgba(255,255,255,.12)); pointer-events: none; }
+@media (max-width: 680px) {
+  .food-features { gap: 15px; margin-top: 38px; }
+  .food-feature, .food-feature-kebabs { grid-template-columns: 1fr; }
+  .food-feature-image { min-height: 245px; grid-column: 1; grid-row: 1; }
+  .food-feature-copy { padding: 32px 25px 42px; }
+  .food-feature-kicker { margin-top: 20px; }
+  .food-feature-number { bottom: 10px; font-size: 38px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .food-feature-image, .food-feature-copy { transition: none !important; transform: none !important; opacity: 1 !important; }
+}

@@ -1,36 +1,52 @@
-# Al Yaseen Halal Butchery
+# Al Yaseen Halal Butchery — Website
 
-A responsive storefront and information website for Al Yaseen Halal Butchery at 138 Haldon St, Lakemba NSW 2195. Visitors can browse product categories and prepare an availability enquiry. The selection list does not place or process orders.
+A responsive, static website for **Al Yaseen Halal Butchery**, located at 138 Haldon St, Lakemba NSW 2195.
 
-## Project files
+## Files
 
-- `index.html` — page content, contact links, directions and local business metadata.
+- `index.html` — website content, contact details, map embed and local business metadata.
 - `style.css` — responsive layout, typography, colours and visual styling.
-- `script.js` — mobile navigation, product search, enquiry list and current-year footer.
-- `AGENTS.md` — project-specific development instructions.
-- `.nojekyll` — present locally for static hosting.
-
-The project has no package manager, build step or external JavaScript dependencies.
+- `script.js` — mobile navigation and current-year footer.
+- `assets/` — reserved for any business-owned photos or logos you add later.
 
 ## Preview locally
 
-Open `index.html` in a browser, or run `python3 -m http.server 8000` from the project directory and visit `http://localhost:8000`.
+You can open `index.html` directly in a browser. For a local development server, run:
 
-## Enquiry list and product details
+```bash
+python3 -m http.server 8000
+```
 
-The client-side list is an enquiry aid only. It does not calculate prices, reserve stock, place orders, accept payment or save selections across reloads. Its email link opens a pre-filled draft that the visitor must send from their own email app. The shop should confirm availability and pricing by phone or email.
+Then visit `http://localhost:8000`.
 
-Current contact details shown:
+## Publish for free with GitHub Pages
 
-- **Phone:** (02) 8065 2500
+1. Sign in to GitHub and create a new repository, for example `al-yaseen-halal-butchery`.
+2. Keep it **Public** if you want to use GitHub Pages on the free plan.
+3. Upload `index.html`, `style.css`, `script.js`, and this `README.md` to the repository's root. You can also upload the `assets` folder.
+4. Open the repository's **Settings → Pages**.
+5. Under **Build and deployment**, choose **Deploy from a branch**.
+6. Select the `main` branch and `/ (root)` folder, then save.
+7. Wait for GitHub Pages to publish the site. The public URL will appear in the Pages settings.
+
+No build tools, package installation or paid hosting are required.
+
+## Before publishing
+
+- Confirm that the business name, contact details, address and opening hours are correct.
+- Replace the illustrative stock food photography with photos of the actual shop and products if available. Images currently load from Unsplash and require an internet connection.
+- The customer feedback section deliberately does not contain invented testimonials. Add genuine customer reviews only with permission, or link it to the business's verified review profile.
+- The Google Maps embed and directions link use the supplied street address. Confirm the map pin points to the correct shop entrance.
+- The contact form has intentionally not been added: enquiries are directed to the supplied phone number and email, so no form service or backend is needed.
+- Opening hours may differ on public holidays; update the site if the business confirms special hours.
+
+## Contact details currently shown
+
 - **Email:** Abusaadhvn@gmail.com
+- **Phone:** (02) 8065 2500
 - **Address:** 138 Haldon St, Lakemba NSW 2195
 - **Facebook:** https://www.facebook.com/alyaseenhalalbutchery/
 
-## Images and video
+## Notes
 
-Food imagery is illustrative stock media from Unsplash; it does not depict verified shop premises, staff or current inventory. The hero video is served from Pexels. These remote assets require an internet connection, and the hero has a static image fallback.
-
-## GitHub Pages
-
-The site is static and can be published from the repository's `main` branch and root directory using GitHub Pages. No paid hosting or package installation is required. Confirm that business details are accurate before publishing.
+This is a static website. It does not take payments, process online orders or store customer information.
